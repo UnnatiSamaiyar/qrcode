@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      const lat = 28.50131;
+      const lon = 77.530079;
+      const ua = navigator.userAgent.toLowerCase();
+
+      if (/iphone|ipad|ipod/.test(ua)) {
+        // iPhone/iPad → open Apple Maps
+        window.location.href = `https://maps.apple.com/?q=${lat},${lon}`;
+      } else {
+        // Android or others → open Google Maps
+        window.location.href = `https://maps.google.com/?q=${lat},${lon}`;
+      }
+    </script>
+  </head>
+  <body>
+    <p>Redirecting to your maps app...</p>
+  </body>
+</html>
